@@ -134,3 +134,21 @@ section.one h2 strong,
 section.one h2 b {
     font-weight: 900;
 }
+
+.d-flex {
+    display: flex;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+@media (min-width:992px) {
+    .d-lg-flex {
+        display: flex;
+    }
+}
